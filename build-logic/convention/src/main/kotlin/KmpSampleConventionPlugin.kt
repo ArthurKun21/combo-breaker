@@ -24,7 +24,11 @@ class KmpSampleConventionPlugin : Plugin<Project> {
                 applyDefaultHierarchyTemplate()
 
                 targets.withType<KotlinMultiplatformAndroidLibraryTarget>().configureEach {
-                    compileSdk = AndroidConfig.COMPILE_SDK
+                    compileSdk {
+                        version = release(AndroidConfig.COMPILE_SDK) {
+                            minorApiLevel = AndroidConfig.COMPILE_SDK_MINOR
+                        }
+                    }
                     minSdk = AndroidConfig.MIN_SDK
 
                     // Compose Multiplatform resources need Android resources enabled on the
