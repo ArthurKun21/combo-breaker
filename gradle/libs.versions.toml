@@ -5,7 +5,7 @@ kotlin = "2.5.0"
 # Compose Multiplatform stable. On Android, CMP resolves to Jetpack Compose 1.12.1.
 compose = "1.13.0"
 # CMP material3 is versioned separately; 1.9.0 is the latest stable release.
-compose-material3 = "1.9.0"
+compose-material3 = "1.13.0"
 
 core-ktx = "1.19.1"
 lifecycle = "2.11.1"
