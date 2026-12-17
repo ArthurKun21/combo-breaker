@@ -7,7 +7,7 @@ compose = "1.13.0"
 # CMP material3 is versioned separately; 1.9.0 is the latest stable release.
 compose-material3 = "1.13.0"
 
-core-ktx = "1.19.1"
+core-ktx = "1.20.0"
 lifecycle = "2.11.1"
 activity-compose = "1.13.0"
 
